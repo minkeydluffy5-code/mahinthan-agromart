@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahinthan Agromart | விவசாயக் கடை</title>
+<style>
+:root{--green:#14532d;--leaf:#2f8f46;--lime:#e7f5e9;--gold:#f4c542;--ink:#183323;--muted:#637568}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Tamil",sans-serif;color:var(--ink);background:#f7fbf7}
+header{background:white;border-bottom:1px solid #e3eee4;position:sticky;top:0;z-index:5}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--green);font-size:20px}.mark{width:44px;height:44px;border-radius:50%;background:linear-gradient(145deg,#a8df63,#16803b);display:grid;place-items:center;color:white;font-size:25px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--green);text-decoration:none;font-weight:700;font-size:14px}
+.lang{border:1px solid #c9ddcb;background:white;border-radius:20px;padding:8px 12px;color:var(--green)}
+.hero{background:linear-gradient(115deg,#e5f5e6,#f8fbe9);padding:55px 0}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:25px;align-items:center}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;color:var(--green);margin:0 0 14px}
+.hero p{font-size:17px;line-height:1.7;color:#46614d;max-width:600px}
+.pill{display:inline-block;background:#d3ebd5;color:var(--green);font-weight:700;padding:7px 12px;border-radius:20px;margin-bottom:15px}
+.hero-art{font-size:110px;text-align:center;background:white;border-radius:28px;padding:24px;box-shadow:0 12px 35px #174d2515}
+.btn{display:inline-block;background:var(--green);color:white;border:0;border-radius:9px;padding:12px 18px;text-decoration:none;font-weight:700;cursor:pointer}
+section{padding:38px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}
+h2{margin:0;color:var(--green);font-size:27px}.muted{color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:white;border:1px solid #e3eee4;border-radius:15px;padding:18px;box-shadow:0 5px 18px #174d2509}
+.icon{height:105px;border-radius:12px;background:var(--lime);display:grid;place-items:center;font-size:55px;margin-bottom:14px}
+.card h3{margin:0 0 8px;color:var(--green)}.price{font-weight:800;margin:12px 0;color:#264b30}
+.notice{background:#fff8df;border:1px solid #f1df9b;border-radius:12px;padding:15px 17px;line-height:1.6}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{background:#123c24;color:#eaf5eb;padding:28px 0;margin-top:20px}footer p{margin:6px 0;color:#cfe3d2}
+.cartbox{position:fixed;right:16px;bottom:16px;background:white;border:1px solid #d6e7d8;box-shadow:0 8px 28px #0002;border-radius:14px;padding:13px 16px;z-index:8;max-width:290px}
+.cartbox strong{color:var(--green)}.cartbox button{margin-top:8px}
+@media(max-width:700px){.hero-grid,.info-grid{grid-template-columns:1fr}.hero{padding:35px 0}.hero-art{font-size:75px}.cards{grid-template-columns:1fr 1fr}nav{gap:10px}.top{align-items:flex-start;flex-wrap:wrap}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}.brand{font-size:17px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand"><div class="mark">🌱</div><div>MAHINTHAN<br>AGROMART</div></div>
+  <nav><a href="#home">முகப்பு</a><a href="#shop">உரங்கள் / Fertilizers</a><a href="#info">மருந்துத் தகவல்</a><a href="#contact">தொடர்பு</a></nav>
+  <button class="lang" onclick="toggleLang()">தமிழ் / English</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div><span class="pill">🌾 Your Trusted Agriculture Partner</span>
+ <h1 id="title">விவசாய வளர்ச்சிக்கு நம்பிக்கையான துணை!</h1>
+ <p id="intro">தரமான உரங்கள் மற்றும் விவசாயத் தகவல்களை ஒரே இடத்தில் அறிந்துகொள்ளுங்கள். இலங்கையிலுள்ள விவசாயிகளுக்காக.</p>
+ <a class="btn" href="#shop" id="shopbtn">உரங்களைப் பார்க்க</a></div>
+ <div class="hero-art">🌿🌞🌾</div>
+</div></section>
+<section id="shop"><div class="wrap">
+ <div class="section-head"><div><h2 id="productsTitle">உரங்கள் / Fertilizers</h2><div class="muted" id="productsSub">மாதிரி தயாரிப்புகள் — விற்பனைக்கு முன் விவரங்களைச் சரிபார்க்கவும்.</div></div></div>
+ <div class="cards">
+  <article class="card"><div class="icon">🌱</div><h3>Organic Compost</h3><p class="muted">கரிம மண் மேம்பாட்டுப் பொருள் — மாதிரி பட்டியல்.</p><div class="price">Rs. 1,250</div><button class="btn" onclick="add('Organic Compost',1250)">கூடையில் சேர்</button></article>
+  <article class="card"><div class="icon">🌿</div><h3>Garden Soil Mix</h3><p class="muted">தோட்ட மண் கலவை — மாதிரி பட்டியல்.</p><div class="price">Rs. 950</div><button class="btn" onclick="add('Garden Soil Mix',950)">கூடையில் சேர்</button></article>
+  <article class="card"><div class="icon">🍃</div><h3>Plant Nutrient Pack</h3><p class="muted">தாவர ஊட்டச்சத்து தொகுப்பு — மாதிரி பட்டியல்.</p><div class="price">Rs. 1,500</div><button class="btn" onclick="add('Plant Nutrient Pack',1500)">கூடையில் சேர்</button></article>
+ </div>
+</div></section>
+<section id="info"><div class="wrap">
+ <div class="section-head"><h2>விவசாய மருந்துத் தகவல் / Crop-care Information</h2></div>
+ <div class="notice">பயிர் பாதுகாப்பு மருந்துகள் பற்றிய பொதுத் தகவல்களை மட்டும் இங்கு வழங்குகிறோம். இந்த Demo-வில் பூச்சிக்கொல்லி அல்லது பிற கட்டுப்படுத்தப்பட்ட விவசாய இரசாயனங்களுக்கு வாங்கும் வசதி இல்லை. இலங்கையில் பொருந்தும் பதிவு, உரிமம், லேபிள் மற்றும் பாதுகாப்பு விதிகளை அதிகாரப்பூர்வமாகச் சரிபார்த்து, தகுதியான பெரியவர்/விவசாய நிபுணரின் ஆலோசனையுடன் மட்டுமே செயல்பட வேண்டும்.</div>
+</div></section>
+<section id="contact"><div class="wrap info-grid">
+ <div><h2>எங்களைத் தொடர்புகொள்ள</h2><p class="muted">Mahinthan Agromart · Sri Lanka</p><p class="muted">தொலைபேசி / WhatsApp: உங்கள் வணிகத் தொடர்பு எண்ணை இங்கு சேர்க்கவும்.</p></div>
+ <div class="notice"><strong>குறிப்பு:</strong> இது ஆரம்ப Demo Website. பொருட்களின் உண்மையான இருப்பு, விலை, டெலிவரி விவரம், COD ஆர்டர் செயலாக்கம் இன்னும் இணைக்கப்படவில்லை.</div>
+</div></section>
+</main>
+<div class="cartbox"><strong>🛒 Cart: <span id="count">0</span> items</strong><div class="muted" id="total">மொத்தம்: Rs. 0</div><button class="btn" onclick="checkout()">COD Demo Order</button></div>
+<footer><div class="wrap"><strong>MAHINTHAN AGROMART</strong><p>Your Trusted Agriculture Partner</p><p>© 2026 Mahinthan Agromart · Demo storefront</p></div></footer>
+<script>
+let cart=[],english=false;
+function add(n,p){cart.push({n,p});document.getElementById('count').textContent=cart.length;document.getElementById('total').textContent='மொத்தம்: Rs. '+cart.reduce((s,x)=>s+x.p,0).toLocaleString('en-LK');}
+function checkout(){if(!cart.length){alert('முதலில் ஒரு பொருளை கூடையில் சேர்க்கவும்.');return;}alert('இது Demo மட்டும். உண்மையான ஆர்டர் பதிவு செய்யப்படவில்லை. மொத்தம்: Rs. '+cart.reduce((s,x)=>s+x.p,0).toLocaleString('en-LK'));}
+function toggleLang(){english=!english;document.getElementById('title').textContent=english?'A trusted partner for growing your farm!':'விவசாய வளர்ச்சிக்கு நம்பிக்கையான துணை!';document.getElementById('intro').textContent=english?'Explore fertilizer listings and useful agricultural information in one place, for farmers in Sri Lanka.':'தரமான உரங்கள் மற்றும் விவசாயத் தகவல்களை ஒரே இடத்தில் அறிந்துகொள்ளுங்கள். இலங்கையிலுள்ள விவசாயிகளுக்காக.';document.getElementById('shopbtn').textContent=english?'Browse fertilizers':'உரங்களைப் பார்க்க';}
+</script>
+</body></html>
